@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="screen_padding">16dp</dimen>
+    <dimen name="card_radius">18dp</dimen>
+    <dimen name="avatar_list">48dp</dimen>
+    <dimen name="avatar_detail">112dp</dimen>
+    <dimen name="avatar_edit">104dp</dimen>
+    <dimen name="fab_size">60dp</dimen>
+    <dimen name="bubble_side_space">64dp</dimen>
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Avatar reutilizable: foto circular o iniciales sobre un círculo de color -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="@dimen/avatar_list"
+    android:layout_height="@dimen/avatar_list">
+
+    <TextView
+        android:id="@+id/avatar_initials"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/bg_circle"
+        android:gravity="center"
+        android:textColor="@color/text_on_color"
+        android:textStyle="bold" />
+
+    <ImageView
+        android:id="@+id/avatar_photo"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/bg_circle"
+        android:contentDescription="@null"
+        android:scaleType="centerCrop"
+        android:visibility="gone" />
+
+</FrameLayout>

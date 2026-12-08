@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple">#7E57C2</color>
+    <color name="purple_dark">#5E35B1</color>
+    <color name="coral">#FF7043</color>
+
+    <color name="background">#F6F3FB</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="input_border">#E3DCF0</color>
+
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_hint">#A7A1B3</color>
+    <color name="text_on_color">#FFFFFF</color>
+    <color name="text_on_color_soft">#D9FFFFFF</color>
+</resources>

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Idioma por defecto: español -->
+<resources>
+    <string name="app_name" translatable="false">ft_hangouts</string>
+
+    <!-- Lista de contactos -->
+    <string name="contacts_empty">Todavía no tienes contactos.\nPulsa + para añadir el primero.</string>
+    <string name="action_add_contact">Añadir contacto</string>
+    <string name="sms_permissions_needed">Sin permisos de SMS no se pueden enviar ni recibir mensajes</string>
+
+    <!-- Menú -->
+    <string name="action_header_color">Color de cabecera</string>
+    <string name="action_edit">Editar</string>
+    <string name="action_delete">Eliminar</string>
+    <string name="action_call">Llamar</string>
+    <string name="action_message">Mensaje</string>
+    <string name="choose_color_title">Elige el color de cabecera</string>
+    <string name="cancel">Cancelar</string>
+
+    <!-- Colores -->
+    <string name="color_purple">Morado</string>
+    <string name="color_coral">Coral</string>
+    <string name="color_pink">Rosa</string>
+    <string name="color_teal">Turquesa</string>
+    <string name="color_blue">Azul</string>
+    <string name="color_orange">Naranja</string>
+    <string name="color_green">Verde</string>
+    <string name="color_indigo">Índigo</string>
+
+    <!-- Campos del contacto -->
+    <string name="label_first_name">Nombre</string>
+    <string name="label_last_name">Apellidos</string>
+    <string name="label_phone">Teléfono</string>
+    <string name="label_email">Correo electrónico</string>
+    <string name="label_address">Dirección</string>
+    <string name="label_notes">Notas</string>
+    <string name="hint_phone">+34 600 000 000</string>
+    <string name="hint_email">nombre@ejemplo.com</string>
+
+    <!-- Formulario -->
+    <string name="title_new_contact">Nuevo contacto</string>
+    <string name="title_edit_contact">Editar contacto</string>
+    <string name="change_photo">Cambiar foto</string>
+    <string name="save">Guardar</string>
+    <string name="contact_saved">Contacto guardado</string>
+    <string name="error_first_name_required">El nombre es obligatorio</string>
+    <string name="error_phone_required">El teléfono es obligatorio</string>
+    <string name="error_phone_invalid">Número de teléfono no válido</string>
+    <string name="error_phone_duplicated">Este número ya pertenece a %1$s</string>
+    <string name="error_email_invalid">Correo electrónico no válido</string>
+    <string name="error_photo">No se pudo cargar la imagen</string>
+
+    <!-- Borrar -->
+    <string name="delete_title">Eliminar contacto</string>
+    <string name="delete_message">¿Seguro que quieres eliminar a %1$s? También se borrará vuestra conversación.</string>
+    <string name="contact_deleted">Contacto eliminado</string>
+
+    <!-- Conversación -->
+    <string name="conversation_empty">Aún no hay mensajes.\n¡Rompe el hielo!</string>
+    <string name="message_hint">Escribe un mensaje…</string>
+    <string name="send">Enviar</string>
+    <string name="sender_me">Tú</string>
+    <string name="error_sms_send">No se pudo enviar el mensaje</string>
+    <string name="error_sms_permission">Necesito permiso para enviar SMS</string>
+    <string name="error_no_phone_app">No hay ninguna app para llamar</string>
+
+    <!-- Segundo plano -->
+    <string name="toast_last_background">Última vez en segundo plano: %1$s</string>
+</resources>

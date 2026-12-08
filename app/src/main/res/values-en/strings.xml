@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Inglés: se usa cuando el sistema está en inglés -->
+<resources>
+    <!-- Contact list -->
+    <string name="contacts_empty">You have no contacts yet.\nTap + to add the first one.</string>
+    <string name="action_add_contact">Add contact</string>
+    <string name="sms_permissions_needed">Without SMS permissions messages cannot be sent or received</string>
+
+    <!-- Menu -->
+    <string name="action_header_color">Header color</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_call">Call</string>
+    <string name="action_message">Message</string>
+    <string name="choose_color_title">Choose the header color</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Colors -->
+    <string name="color_purple">Purple</string>
+    <string name="color_coral">Coral</string>
+    <string name="color_pink">Pink</string>
+    <string name="color_teal">Teal</string>
+    <string name="color_blue">Blue</string>
+    <string name="color_orange">Orange</string>
+    <string name="color_green">Green</string>
+    <string name="color_indigo">Indigo</string>
+
+    <!-- Contact fields -->
+    <string name="label_first_name">First name</string>
+    <string name="label_last_name">Last name</string>
+    <string name="label_phone">Phone</string>
+    <string name="label_email">Email</string>
+    <string name="label_address">Address</string>
+    <string name="label_notes">Notes</string>
+    <string name="hint_phone">+44 7700 900000</string>
+    <string name="hint_email">name@example.com</string>
+
+    <!-- Form -->
+    <string name="title_new_contact">New contact</string>
+    <string name="title_edit_contact">Edit contact</string>
+    <string name="change_photo">Change photo</string>
+    <string name="save">Save</string>
+    <string name="contact_saved">Contact saved</string>
+    <string name="error_first_name_required">First name is required</string>
+    <string name="error_phone_required">Phone number is required</string>
+    <string name="error_phone_invalid">Invalid phone number</string>
+    <string name="error_phone_duplicated">This number already belongs to %1$s</string>
+    <string name="error_email_invalid">Invalid email address</string>
+    <string name="error_photo">The image could not be loaded</string>
+
+    <!-- Delete -->
+    <string name="delete_title">Delete contact</string>
+    <string name="delete_message">Are you sure you want to delete %1$s? Your conversation will also be deleted.</string>
+    <string name="contact_deleted">Contact deleted</string>
+
+    <!-- Conversation -->
+    <string name="conversation_empty">No messages yet.\nBreak the ice!</string>
+    <string name="message_hint">Type a message…</string>
+    <string name="send">Send</string>
+    <string name="sender_me">You</string>
+    <string name="error_sms_send">The message could not be sent</string>
+    <string name="error_sms_permission">Permission to send SMS is required</string>
+    <string name="error_no_phone_app">No app available to make calls</string>
+
+    <!-- Background -->
+    <string name="toast_last_background">Last time in background: %1$s</string>
+</resources>

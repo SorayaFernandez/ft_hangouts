@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Foto de perfil -->
+        <include
+            android:id="@+id/edit_avatar"
+            layout="@layout/view_avatar"
+            android:layout_width="@dimen/avatar_edit"
+            android:layout_height="@dimen/avatar_edit"
+            android:layout_gravity="center_horizontal" />
+
+        <TextView
+            android:id="@+id/btn_change_photo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="4dp"
+            android:background="?android:attr/selectableItemBackground"
+            android:padding="10dp"
+            android:text="@string/change_photo"
+            android:textStyle="bold" />
+
+        <!-- Campos -->
+        <TextView
+            style="@style/FieldLabel"
+            android:text="@string/label_first_name" />
+
+        <EditText
+            android:id="@+id/input_first_name"
+            style="@style/FormInput"
+            android:importantForAutofill="no"
+            android:inputType="textPersonName|textCapWords" />
+
+        <TextView
+            style="@style/FieldLabel"
+            android:text="@string/label_last_name" />
+
+        <EditText
+            android:id="@+id/input_last_name"
+            style="@style/FormInput"
+            android:importantForAutofill="no"
+            android:inputType="textPersonName|textCapWords" />
+
+        <TextView
+            style="@style/FieldLabel"
+            android:text="@string/label_phone" />
+
+        <EditText
+            android:id="@+id/input_phone"
+            style="@style/FormInput"
+            android:hint="@string/hint_phone"
+            android:importantForAutofill="no"
+            android:inputType="phone" />
+
+        <TextView
+            style="@style/FieldLabel"
+            android:text="@string/label_email" />
+
+        <EditText
+            android:id="@+id/input_email"
+            style="@style/FormInput"
+            android:hint="@string/hint_email"
+            android:importantForAutofill="no"
+            android:inputType="textEmailAddress" />
+
+        <TextView
+            style="@style/FieldLabel"
+            android:text="@string/label_address" />
+
+        <EditText
+            android:id="@+id/input_address"
+            style="@style/FormInput"
+            android:importantForAutofill="no"
+            android:inputType="textPostalAddress|textCapSentences" />
+
+        <TextView
+            style="@style/FieldLabel"
+            android:text="@string/label_notes" />
+
+        <EditText
+            android:id="@+id/input_notes"
+            style="@style/FormInput"
+            android:gravity="top|start"
+            android:imeOptions="actionDone"
+            android:importantForAutofill="no"
+            android:inputType="textMultiLine|textCapSentences"
+            android:minLines="3" />
+
+        <Button
+            android:id="@+id/btn_save"
+            style="@style/PillButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:text="@string/save" />
+
+    </LinearLayout>
+
+</ScrollView>
