@@ -3,7 +3,7 @@
 Aplicación Android para guardar contactos y hablar con ellos por SMS, desarrollada en Java como parte del currículo de **42 Madrid**.
 
 ## Demo
-[Uploading Demo.webm…]()
+[Demo.webm](https://github.com/user-attachments/assets/2dee527c-4038-4d8e-bf73-2bf60b3420a8)
 
 ---
 
@@ -181,9 +181,8 @@ La app no usa la agenda del sistema. Tiene su propia base de datos `hangouts.db`
 |---|---|
 | `SEND_SMS` | Enviar mensajes a los contactos |
 | `RECEIVE_SMS` | Recibir mensajes y guardarlos en la conversación |
-| `CALL_PHONE` | Llamar directamente desde la app. Si se deniega, se abre el marcador con el número escrito |
+| `CALL_PHONE` | Llamar directamente desde la app. Si se deniega, se abre el marcador con el número escrito |[Demo.webm](https://github.com/user-attachments/assets/f91001b2-ff62-47a5-af94-986d4f0c55a0)
 
-Todos se piden en tiempo de ejecución. La app sigue funcionando como agenda aunque se denieguen.
 
 ## Autora
 
