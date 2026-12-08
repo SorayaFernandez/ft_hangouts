@@ -3,10 +3,7 @@
 Aplicación Android para guardar contactos y hablar con ellos por SMS, desarrollada en Java como parte del currículo de **42 Madrid**.
 
 ## Demo
-
-<!-- VIDEO DEMO: arrastra aquí el vídeo (.mp4) desde el editor de GitHub o pega su enlace -->
-
-
+[Grabación de pantalla desde 2026-12-08 19-43-07.webm](https://github.com/user-attachments/assets/50243284-e6ac-4725-bbf4-e60d179544cb)
 
 ---
 
