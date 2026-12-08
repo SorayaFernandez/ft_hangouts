@@ -182,8 +182,3 @@ La app no usa la agenda del sistema. Tiene su propia base de datos `hangouts.db`
 | `SEND_SMS` | Enviar mensajes a los contactos |
 | `RECEIVE_SMS` | Recibir mensajes y guardarlos en la conversación |
 | `CALL_PHONE` | Llamar directamente desde la app. Si se deniega, se abre el marcador con el número escrito |[Demo.webm](https://github.com/user-attachments/assets/f91001b2-ff62-47a5-af94-986d4f0c55a0)
-
-
-
-
-**Soraya Fernández** · [`sofernan`](https://profile.intra.42.fr/users/sofernan) · 42 Madrid
